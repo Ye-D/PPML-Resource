@@ -23,7 +23,7 @@
   <rect width="1120" height="238" rx="16" fill="url(#field)"/>
   <rect x="562" width="536" height="238" fill="url(#grid)"/>
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-    <text x="52" y="51" fill="#79ead3" font-size="17" font-weight="700" letter-spacing="3.8">PPML  /  READING LIST</text>
+    <text x="52" y="51" fill="#79ead3" font-size="17" font-weight="700" letter-spacing="3.8">MPC  /  HE  /  PRIVATE AI</text>
     <text x="49" y="122" fill="#f6fbff" font-size="57" font-weight="700" letter-spacing="-1.7">Privacy-Preserving</text>
     <text x="49" y="185" fill="#f6fbff" font-size="57" font-weight="700" letter-spacing="-1.7">Machine Learning</text>
   </g>

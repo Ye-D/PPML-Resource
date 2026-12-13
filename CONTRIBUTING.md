@@ -10,7 +10,7 @@ We focus on MPC, its building blocks (including secret sharing, garbled circuits
 
 ## Add an entry
 
-1. Check the official publication record. Use the conference year or journal issue year, even if a preprint appeared earlier.
+1. Check the official publication record. Use the conference year or journal issue year, even if a preprint appeared earlier. If the program is pending, link the paper and an author's public listing that names the venue and year. Mark the venue as *forthcoming per authors* until the conference confirms it. Omit submissions under review.
 2. Edit [README.md](README.md) directly. Add one row in alphabetical order under the year. Use the published title as the link and identify the main cryptographic method.
 3. In the pull request, link the publication record and briefly explain which part of the model computation the protocol protects.
 

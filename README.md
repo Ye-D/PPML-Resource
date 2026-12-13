@@ -4,7 +4,7 @@ Papers on **secure multi-party computation (MPC)** and **homomorphic encryption 
 
 ## Papers by year
 
-[2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2018](#2018) · [2017](#2017) · [2016](#2016) · [2015](#2015)
+[2027](#2027) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2018](#2018) · [2017](#2017) · [2016](#2016) · [2015](#2015)
 
 **MPC** · 2PC, 3PC and 4PC specify the number of parties. GC denotes garbled circuits and FSS denotes function secret sharing.
 
@@ -12,20 +12,34 @@ Papers on **secure multi-party computation (MPC)** and **homomorphic encryption 
 
 [Implementations](RESOURCES.md) · [Selection criteria](CONTRIBUTING.md)
 
+## 2027
+
+| Paper | Method | Venue |
+| :--- | :--- | :--- |
+| [Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference](https://arxiv.org/abs/2612.11328) | MPC + HE | USENIX Security ([forthcoming per authors](https://guowen-xu.github.io/publications/#2027)) |
+
+[Back to years](#papers-by-year)
+
 ## 2026
 
 | Paper | Method | Venue |
 | :--- | :--- | :--- |
+| [Argmax and XGBoost Training over Fully Homomorphic Encryption](https://petsymposium.org/popets/2026/popets-2026-0010.php) | FHE | PoPETs |
 | [Capricorn: Highly Efficient and Secure Mixture of Experts Inference Framework](https://neurips.cc/virtual/2026/poster/152572) · [OpenReview](https://openreview.net/forum?id=S71JaPVRqX) | MPC | NeurIPS |
 | [Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference](https://doi.org/10.1145/3830418.3843864) | CKKS | SOSP |
 | [CipherFlow: Compiling AI Programs for Efficient Cryptographically Secure Inference](https://neurips.cc/virtual/2026/poster/155825) · [OpenReview](https://openreview.net/forum?id=2b0g4FkPGD) | MPC + HE | NeurIPS |
 | [CryptPEFT: Efficient and Private Neural Network Inference via Parameter-Efficient Fine-Tuning](https://www.ndss-symposium.org/ndss-paper/cryptpeft-efficient-and-private-neural-network-inference-via-parameter-efficient-fine-tuning/) | MPC | NDSS |
+| [CURE: Privacy-Preserving Split Learning Done Right](https://petsymposium.org/popets/2026/popets-2026-0047.php) | HE | PoPETs |
+| [Decor: Delegated Computation on Randomness for Secure Evaluation of Nonlinear Functions](https://doi.org/10.1109/sp63933.2026.00256) | MPC | IEEE S&P |
 | [Euston: Efficient and User-Friendly Secure Transformer Inference with Non-Interactivity](https://doi.org/10.1109/sp63933.2026.00048) · [ePrint](https://eprint.iacr.org/2026/046.pdf) | CKKS | IEEE S&P |
 | [Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data](https://neurips.cc/virtual/2026/poster/148321) · [OpenReview](https://openreview.net/forum?id=yglphSefi0) | FHE | NeurIPS |
 | [FEnc2: Unifying Data Packing for Efficient Private Inference via Convolution and Architecture-Aware Fragment Encoding](https://doi.org/10.1109/isca66397.2026.00136) | CKKS | ISCA |
+| [FHEON: A Configurable Framework for Developing Privacy-Preserving Encrypted Neural Networks](https://petsymposium.org/popets/2026/popets-2026-0133.php) | CKKS | PoPETs |
 | [FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing](https://icml.cc/virtual/2026/poster/63483) · [OpenReview](https://openreview.net/forum?id=WpUpj8DrVB) | FSS | ICML |
 | [G-HEMP: Fast Multi-GPU Private Inference for Large-Scale GCNs with Homomorphic Encryption](https://mlsys.org/virtual/2026/poster/3588) · [OpenReview](https://openreview.net/forum?id=RSTrFSPIMy) | HE | MLSys |
 | [HEPIC: Private Inference over Homomorphic Encryption with Client Intervention](https://doi.org/10.1145/3779212.3790170) | HE | ASPLOS |
+| [Hyperion: Private Token Sampling with Homomorphic Encryption](https://aclanthology.org/2026.acl-long.644/) | HE | ACL |
+| [Improved Robust Verifiable Federated Learning Based on Packed Secret Sharing](https://neurips.cc/virtual/2026/poster/148144) · [OpenReview](https://openreview.net/forum?id=zvSw7s379j) | MPC | NeurIPS |
 | [Jaguar: Fast Private Neural Network Inference with Power-of-Two Homomorphic Arithmetic](https://neurips.cc/virtual/2026/poster/148765) · [OpenReview](https://openreview.net/forum?id=vEZC3kzDrD) | 2PC + HE | NeurIPS |
 | [Kangaroo: A Private and Amortized Inference Framework over WAN for Large-Scale Decision Tree Evaluation](https://www.ndss-symposium.org/ndss-paper/kangaroo-a-private-and-amortized-inference-framework-over-wan-for-large-scale-decision-tree-evaluation/) | HE | NDSS |
 | [LightShark: Actively Secure Machine-Learning Inference Based on Lightweight Authenticated Distributed Comparison Function](https://doi.org/10.1145/3830454.3832717) · [ePrint](https://eprint.iacr.org/2026/1487) | FSS | ACM CCS |
@@ -36,7 +50,9 @@ Papers on **secure multi-party computation (MPC)** and **homomorphic encryption 
 | [Nudge: A Private Recommendations Engine](https://www.usenix.org/conference/usenixsecurity26/presentation/henzinger) | 3PC | USENIX Security |
 | [OptiPrime: Optimizing Private Inference through Protocol-Hardware Co-design](https://arxiv.org/abs/2609.16898) · [Code](https://github.com/PKU-SEC-Lab/OptiPrime) | MPC + HE | MICRO |
 | [Orbit: Optimizing Rescale and Bootstrap Placement with Integer Linear Programming Techniques for Secure Inference](https://www.usenix.org/conference/usenixsecurity26/presentation/zhou) | CKKS | USENIX Security |
+| [PackCNN: Adaptive Data Packing for BSGS-Based Privacy-Preserving Convolutional Neural Network Inference](https://doi.org/10.1145/3830454.3846737) | FHE | ACM CCS |
 | [PAPER: Privacy-Preserving Convolutional Neural Networks using Low-Degree Polynomial Approximations and Structural Optimizations on Leveled FHE](https://doi.org/10.1145/3830454.3846703) | HE | ACM CCS |
+| [PCFormer: Accelerating Privacy-preserving Transformer Inference by Partition and Combination](https://ojs.aaai.org/index.php/AAAI/article/view/40033) | MPC + HE | AAAI |
 | [Practical Anonymous Two-Party Gradient Boosting Decision Tree](https://doi.org/10.1109/sp63933.2026.00084) · [Code](https://github.com/Tencent/PowerFL-AnonGBDT) | 2PC + HE | IEEE S&P |
 | [RBOOT: Accelerating Homomorphic Neural Network Inference by Fusing ReLU within Bootstrapping](https://www.usenix.org/conference/usenixsecurity26/presentation/yang-zhaomin) | FHE | USENIX Security |
 | [ReBoot: Encrypted Training of Deep Neural Networks with CKKS Bootstrapping](https://ojs.aaai.org/index.php/AAAI/article/view/39670) | CKKS | AAAI |
@@ -45,9 +61,12 @@ Papers on **secure multi-party computation (MPC)** and **homomorphic encryption 
 | [Scalable Privacy-Preserving Neural Network Training over Z2k via RMFE-Based Packing and Mixed-Circuit Computation](https://ojs.aaai.org/index.php/AAAI/article/view/40132) | MPC | AAAI |
 | [SecMoE: Communication-Efficient Secure MoE Inference via Select-Then-Compute](https://ojs.aaai.org/index.php/AAAI/article/view/39721) | 2PC + HE | AAAI |
 | [SecP-Tuning: Efficient Privacy-Preserving Prompt Tuning for Large Language Models via MPC](https://iclr.cc/virtual/2026/poster/10007974) · [OpenReview](https://openreview.net/forum?id=iJNM7KY8FD) | MPC | ICLR |
+| [Secure and Privacy-Preserving Vertical Federated Learning](https://petsymposium.org/popets/2026/popets-2026-0099.php) | MPC | PoPETs |
+| [Secure Inference for Diffusion Models via Unconditional Scores](https://iclr.cc/virtual/2026/poster/10011346) · [OpenReview](https://openreview.net/forum?id=6t9YPOZH0w) | 2PC | ICLR |
 | [Secure Outlier-Aware Large Language Model Inference](https://iclr.cc/virtual/2026/poster/10009285) · [OpenReview](https://openreview.net/forum?id=Tmrjxq4d7w) | MPC | ICLR |
 | [SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA](https://iclr.cc/virtual/2026/poster/10009665) · [OpenReview](https://openreview.net/forum?id=PWChrnrw7Z) | HE | ICLR |
 | [SMASH: Scalable Maliciously Secure Hybrid Multi-party Computation Framework for Privacy-Preserving Large Language Models](https://www.usenix.org/conference/usenixsecurity26/presentation/lv) | MPC | USENIX Security |
+| [Training TFHE-Based Neural Networks with Approximated Floating-Point Arithmetic](https://petsymposium.org/popets/2026/popets-2026-0126.php) | TFHE | PoPETs |
 | [Tricycle: Private Transformer Inference with Tricyclic Encodings](https://doi.org/10.1145/3830454.3846818) · [ePrint](https://eprint.iacr.org/2025/1200) | HE | ACM CCS |
 | [ULD-Net: Enabling Ultra-Low-Degree Fully Polynomial Networks for Homomorphically Encrypted Inference](https://iclr.cc/virtual/2026/poster/10010171) · [OpenReview](https://openreview.net/forum?id=Jngc6oTe8R) | HE | ICLR |
 
@@ -57,11 +76,40 @@ Papers on **secure multi-party computation (MPC)** and **homomorphic encryption 
 
 | Paper | Method | Venue |
 | :--- | :--- | :--- |
+| [Athena: Accelerating Quantized Convolutional Neural Networks under Fully Homomorphic Encryption](https://doi.org/10.1145/3725843.3756103) | FHE | MICRO |
 | [Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC](https://www.usenix.org/conference/usenixsecurity25/presentation/xu-tianshi) · [ePrint](https://eprint.iacr.org/2025/1532) | MPC + CKKS | USENIX Security |
 | [BumbleBee: Secure Two-party Inference Framework for Large Transformers](https://www.ndss-symposium.org/ndss-paper/bumblebee-secure-two-party-inference-framework-for-large-transformers/) | 2PC + HE | NDSS |
+| [Cinnamon: A Framework for Scale-Out Encrypted AI](https://doi.org/10.1145/3669940.3707260) | FHE | ASPLOS |
+| [CipherPrune: Efficient and Scalable Private Transformer Inference](https://iclr.cc/virtual/2025/poster/28463) · [OpenReview](https://openreview.net/forum?id=mUMvr33FTu) | MPC + HE | ICLR |
+| [Co-Prime: A Co-design Framework for Privacy Preserving Machine Learning on FPGA](https://doi.org/10.1145/3719027.3765090) | MPC | ACM CCS |
+| [Comet: Accelerating Private Inference for Large Language Model by Predicting Activation Sparsity](https://doi.org/10.1109/sp61157.2025.00182) | MPC | IEEE S&P |
+| [Communication Efficient Secure and Private Multi-Party Deep Learning](https://petsymposium.org/popets/2025/popets-2025-0010.php) | MPC | PoPETs |
+| [CryptGNN: Enabling Secure Inference for Graph Neural Networks](https://doi.org/10.1145/3719027.3765232) | MPC | ACM CCS |
+| [CryptoMoE: Privacy-Preserving and Scalable Mixture of Experts Inference via Balanced Expert Routing](https://neurips.cc/virtual/2025/poster/119592) · [OpenReview](https://openreview.net/forum?id=8pEqukyGrj) | 2PC + HE | NeurIPS |
+| [DCT-CryptoNets: Scaling Private Inference in the Frequency Domain](https://iclr.cc/virtual/2025/poster/28520) · [OpenReview](https://openreview.net/forum?id=lPJUQsSIxm) | FHE | ICLR |
+| [DictPFL: Efficient and Private Federated Learning on Encrypted Gradients](https://neurips.cc/virtual/2025/poster/119806) · [OpenReview](https://openreview.net/forum?id=6FEpFCqH7o) | HE | NeurIPS |
+| [Distributed Private Aggregation in Graph Neural Networks](https://www.usenix.org/conference/usenixsecurity25/presentation/jia-huanhuan) | MPC | USENIX Security |
+| [Efficient Decoding Methods for Language Models on Encrypted Data](https://aclanthology.org/2025.findings-ijcnlp.111/) | HE | IJCNLP–AACL Findings |
+| [EncryptedLLM: Privacy-Preserving Large Language Model Inference via GPU-Accelerated Fully Homomorphic Encryption](https://icml.cc/virtual/2025/poster/45395) · [OpenReview](https://openreview.net/forum?id=PGNff6H1TV) | FHE | ICML |
+| [FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks](https://icml.cc/virtual/2025/poster/44172) · [OpenReview](https://openreview.net/forum?id=m74x7brnd6) | HE | ICML |
 | [Gibbon: Faster Secure Two-party Training of Gradient Boosting Decision Tree](https://doi.org/10.1145/3719027.3744866) | 2PC | ACM CCS |
+| [LOHEN: Layer-wise Optimizations for Neural Network Inferences over Encrypted Data with High Performance or Accuracy](https://www.usenix.org/conference/usenixsecurity25/presentation/nam-lohen) | FHE | USENIX Security |
 | [Mosformer: Maliciously Secure Three-Party Inference Framework for Large Transformers](https://eprint.iacr.org/2025/1510) | 3PC | ACM CCS |
+| [MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference](https://neurips.cc/virtual/2025/poster/116363) · [OpenReview](https://openreview.net/forum?id=kd6hcHUl9C) | MPC | NeurIPS |
+| [OPA: One-Shot Private Aggregation with Single Client Interaction and Its Applications to Federated Learning](https://doi.org/10.1007/978-3-032-01913-4_10) · [ePrint](https://eprint.iacr.org/2024/723) | MPC | CRYPTO |
+| [Optimizing Encrypted Neural Networks: Model Design, Quantization and Fine-Tuning Using FHEW/TFHE](https://petsymposium.org/popets/2025/popets-2025-0172.php) | TFHE | PoPETs |
+| [Orion: A Fully Homomorphic Encryption Framework for Deep Learning](https://doi.org/10.1145/3676641.3716008) | FHE | ASPLOS |
+| [PIGEON: A High Throughput Framework for Private Inference of Neural Networks using Secure Multiparty Computation](https://petsymposium.org/popets/2025/popets-2025-0090.php) | MPC | PoPETs |
+| [PrivDNFIS: Privacy-preserving and Efficient Deep Neuro-Fuzzy Inference System](https://ojs.aaai.org/index.php/AAAI/article/view/34222) | HE | AAAI |
+| [SEAF: Secure Evaluation on Activation Functions with Dynamic Precision for Secure Two-Party Inference](https://www.usenix.org/conference/usenixsecurity25/presentation/guo-hao-seaf) | 2PC | USENIX Security |
+| [SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding](https://icml.cc/virtual/2025/poster/44319) · [OpenReview](https://openreview.net/forum?id=j7H4mbeOI1) | FSS | ICML |
 | [Secure Transformer Inference Made Non-interactive](https://www.ndss-symposium.org/ndss-paper/secure-transformer-inference-made-non-interactive/) | FHE | NDSS |
+| [SHAFT: Secure, Handy, Accurate and Fast Transformer Inference](https://www.ndss-symposium.org/ndss-paper/shaft-secure-handy-accurate-and-fast-transformer-inference/) | 2PC | NDSS |
+| [SHARK: Actively Secure Inference Using Function Secret Sharing](https://doi.org/10.1109/sp61157.2025.00175) | FSS | IEEE S&P |
+| [SIGuard: Guarding Secure Inference with Post Data Privacy](https://www.ndss-symposium.org/ndss-paper/siguard-guarding-secure-inference-with-post-data-privacy/) | MPC | NDSS |
+| [SLOTHE: Lazy Approximation of Non-Arithmetic Neural Network Functions over Encrypted Data](https://www.usenix.org/conference/usenixsecurity25/presentation/nam-slothe) | CKKS | USENIX Security |
+| [THOR: Secure Transformer Inference with Homomorphic Encryption](https://doi.org/10.1145/3719027.3765150) · [ePrint](https://eprint.iacr.org/2024/1881) | HE | ACM CCS |
+| [WPC: Weight Plaintext Compression for CNN Inference based on RNS-CKKS](https://doi.org/10.1145/3719027.3765022) | CKKS | ACM CCS |
 
 [Back to years](#papers-by-year)
 

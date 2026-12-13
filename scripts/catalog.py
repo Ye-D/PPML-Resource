@@ -70,16 +70,16 @@ def render(papers, venues):
     groups = defaultdict(list)
     for v in venues:
         groups[v["area"]].append(v["venue"])
-    stats = f'**{len(papers)} papers** across **{len(counts)} venues**'
-    home = ["## 2026 collection", "", f"{stats} · Updated 13 December 2026 · [CSV](papers/2026.csv)",
+    stats = f"**{len(papers)} papers** · **{len(topics)} topics** · **{len(counts)} venues**"
+    home = ["## 2026 collection", "", f"{stats} · [CSV](papers/2026.csv) · [Selection criteria](CONTRIBUTING.md#selection-criteria)",
             "", "| Topic | Research focus | Papers |", "| :--- | :--- | ---: |"]
     by_topic = ["# 2026 papers by topic", "",
-                "[Home](../README.md) · [By venue](venues.md) · [CSV](2026.csv)", "",
-                "Each paper appears once under its primary topic. A focus label identifies what to look for in the paper.",
+                "[Home](../README.md) · [By venue](venues.md) · [Tools](../RESOURCES.md) · [CSV](2026.csv)", "",
+                "Follow a paper title to read it, or select a venue to see its program and the other papers accepted there.",
                 "", " · ".join(f"[{name}](#{anchor(name)})" for name, _ in TOPICS.values())]
     for key, (name, desc) in TOPICS.items():
         home.append(f"| [{name}](papers/2026.md#{anchor(name)}) | {desc} | {topics[key]} |")
-        by_topic.extend(["", f"## {name}", "", f"{desc} · [All topics](#2026-papers-by-topic)", "",
+        by_topic.extend(["", f"## {name}", "", f"**{topics[key]} papers** · {desc} · [All topics](#2026-papers-by-topic)", "",
                          "| Paper and focus | Venue |", "| :--- | :--- |"])
         for p in papers:
             if p["topic"] == key:
@@ -88,23 +88,26 @@ def render(papers, venues):
 
     home.extend(["", "### Browse by venue", ""])
     by_venue = ["# 2026 papers by venue", "",
-                "[Home](../README.md) · [By topic](2026.md) · [CSV](2026.csv)", "",
-                "The program links below document acceptance. Paper links lead to a publisher, conference record or author copy. "
-                "For LUTHE and NetFED, the links point to the relevant MICRO sessions.", ""]
+                "[Home](../README.md) · [By topic](2026.md) · [Tools](../RESOURCES.md) · [CSV](2026.csv)", "",
+                "Select a topic to compare papers across venues. Each venue links to its official program or proceedings. "
+                "LUTHE and NetFED link to their MICRO sessions.", ""]
     for page, prefix in ((home, "papers/venues.md"), (by_venue, "")):
         page.extend(["| Area | Venues | Papers |", "| :--- | :--- | ---: |"])
         for area, names in groups.items():
-            links = " · ".join(f"[{v}]({prefix}#{anchor(v)})" for v in names)
+            links = " · ".join(f"[{v}]({prefix}#{anchor(v)}) ({counts[v]})" for v in names)
             page.append(f"| {area} | {links} | {sum(counts[v] for v in names)} |")
-    home.extend(["", "Counts cover selected papers. Each contribution is counted once, including papers presented as both talks and posters. "
-                 "[Selection criteria and sources](CONTRIBUTING.md#selection-criteria)"])
+    home.extend(["", "Updated 13 December 2026. Counts include each selected paper once, regardless of presentation format."])
     for v in venues:
         name = v["venue"]
+        total = counts[name]
+        label = "paper" if total == 1 else "papers"
         by_venue.extend(["", f"## {name}", "",
-                         f'[{name} 2026 program]({v["program"]}) · [All venues](#2026-papers-by-venue)', ""])
+                         f'**{total} {label}** · [{name} 2026 program]({v["program"]}) · [All venues](#2026-papers-by-venue)', "",
+                         "| Paper | Topic |", "| :--- | :--- |"])
         entries = (p for p in papers if p["venue"] == name)
         for p in sorted(entries, key=lambda p: p["title"].casefold()):
-            by_venue.append(f'- {link(p)}')
+            topic = TOPICS[p["topic"]][0]
+            by_venue.append(f"| {link(p)} | [{topic}](2026.md#{anchor(topic)}) |")
     readme = ROOT / "README.md"
     start, end = "<!-- catalog -->", "<!-- /catalog -->"
     before, section = readme.read_text(encoding="utf-8").split(start)

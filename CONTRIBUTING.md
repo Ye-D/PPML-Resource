@@ -1,6 +1,6 @@
 # Contributing to PPML Resource
 
-[Home](README.md) · [Topic index](papers/2026.md) · [Venue index](papers/venues.md)
+[Home](README.md) · [Topic index](papers/2026.md) · [Venue index](papers/venues.md) · [Tools and tutorials](RESOURCES.md)
 
 ## Selection criteria
 
@@ -31,4 +31,7 @@ python3 scripts/catalog.py --check
 
 The script updates the collection section of the README and both 2026 indexes. It checks for duplicate titles and primary links, missing fields, unknown topics or venues and stale generated pages. Confirm the linked page and paper title manually.
 
-For earlier years, edit the [2025 list](2025-%3E.md#2025) or [archive](%3C-2025.md) directly.
+## Earlier papers and tools
+
+- Edit the [2025 list](2025-%3E.md#2025) or [archive](%3C-2025.md) directly. Put papers in the relevant topic and year group. Use an em dash when publication details are unknown.
+- Add tools and tutorials to [RESOURCES.md](RESOURCES.md) under their primary use case. Link to the original repository or article and describe what it helps readers do in the pull request.

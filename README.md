@@ -2,6 +2,8 @@
 
 Papers on **secure multi-party computation (MPC)** and **homomorphic encryption (HE)** for training and inference in classical machine learning, deep learning and large language models.
 
+> [**PPML-Resource**](https://github.com/Ye-D/PPML-Resource) has been included in the IEEE Communications Society’s [**Best Readings in Privacy Preservation for Machine Learning in Communications**](https://www.comsoc.org/publications/best-readings/privacy-preservation-machine-learning-communications).
+
 ## Papers by year
 
 [2027](#2027) · [2026](#2026) · [2025](#2025) · [2024](#2024) · [2023](#2023) · [2022](#2022) · [2021](#2021) · [2020](#2020) · [2019](#2019) · [2018](#2018) · [2017](#2017) · [2016](#2016) · [2015](#2015)

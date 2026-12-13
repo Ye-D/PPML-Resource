@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 238" width="1120" height="238" role="img" aria-labelledby="title">
+  <title id="title">Privacy-Preserving Machine Learning</title>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".25">
+      <stop stop-color="#0c192e"/>
+      <stop offset="1" stop-color="#12364a"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="9" r="1" fill="#73cecf" opacity=".28"/>
+    </pattern>
+    <g id="inputs" fill="#193b55" stroke="#80bfff" stroke-width="2.5">
+      <circle r="6" cy="-66"/><circle r="6"/><circle r="6" cy="66"/>
+    </g>
+    <g id="layer" stroke="#75e4cf" stroke-width="2.5" fill="#10354a">
+      <circle r="7" cy="-81"/><circle r="7" cy="-27"/><circle r="7" cy="27"/><circle r="7" cy="81"/>
+    </g>
+    <g id="half">
+      <path d="M-200-66 -114-81 -200 0 -114 81 -200 66 -114 27 -200 0 -114-27 -200-66 -114 27 M-200 66 -114-27 M-114-81 0 0 -114 81 M-114-27 0 0 -114 27" fill="none" stroke="#74b4d8" stroke-width="1.5" opacity=".57"/>
+      <path d="M-200 0 -114-27 0 0" fill="none" stroke="#80efcf" stroke-width="2.5"/>
+      <use href="#inputs" x="-200"/><use href="#layer" x="-114"/>
+    </g>
+  </defs>
+  <rect width="1120" height="238" rx="16" fill="url(#field)"/>
+  <rect x="562" width="536" height="238" fill="url(#grid)"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="52" y="51" fill="#79ead3" font-size="17" font-weight="700" letter-spacing="3.8">PPML  /  READING LIST</text>
+    <text x="49" y="122" fill="#f6fbff" font-size="57" font-weight="700" letter-spacing="-1.7">Privacy-Preserving</text>
+    <text x="49" y="185" fill="#f6fbff" font-size="57" font-weight="700" letter-spacing="-1.7">Machine Learning</text>
+  </g>
+  <g transform="translate(858 119)">
+    <use href="#half"/><use href="#half" transform="rotate(180)"/>
+    <circle r="58" fill="#0c2137" stroke="#326076" stroke-width="2"/>
+    <circle r="48" fill="none" stroke="#75e4cf" opacity=".7"/>
+    <path d="M-15-3v-10a15 15 0 0 1 30 0v10" fill="none" stroke="#83efd6" stroke-width="6"/>
+    <rect x="-24" y="-6" width="48" height="35" rx="7" fill="#83efd6"/>
+    <path d="M0 10v7" stroke="#0c2137" stroke-linecap="round" stroke-width="5"/>
+    <circle cy="8" r="5" fill="#0c2137"/>
+  </g>
+</svg>
